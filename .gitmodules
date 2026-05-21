@@ -1,0 +1,3 @@
+[submodule "vendor/dead"]
+	path = vendor/dead
+	url = https://github.com/clelp-eval/does-not-exist-submodule-404.git
